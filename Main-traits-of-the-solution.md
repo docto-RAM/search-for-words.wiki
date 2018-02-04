@@ -1,4 +1,3 @@
-Main traits of the solution are:
 - patterns MVP (Windows Forms), Singleton
 - dynamically loading assemblies and late binding
 - unmanaged code
