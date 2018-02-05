@@ -1,3 +1,4 @@
+- Visual Studio 2017 IDE
 - patterns MVP (Windows Forms), Singleton
 - dynamically loading assemblies and late binding
 - unmanaged code
